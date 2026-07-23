@@ -16,6 +16,18 @@ public class Appointment {
         this.appointmentDateTime = appointmentDateTime;
         this.reminderSent = false;
     }
+    
+    public Appointment(int appointmentId,
+            Patient patient,
+            Doctor doctor,
+            String appointmentDateTime,
+            boolean reminderSent) {
+    	this.appointmentId = appointmentId;
+        this.patient = patient;
+        this.doctor = doctor;
+        this.appointmentDateTime = appointmentDateTime;
+        this.reminderSent = reminderSent;
+        }
 
     // Getters
     public int getAppointmentId() {

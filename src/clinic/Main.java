@@ -2,12 +2,25 @@ package clinic;
 
 import java.util.Scanner;
 
+
 public class Main {
 
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
         ClinicAdmin admin = new ClinicAdmin();
+        
+        
+     /* test case for DoctorDAO.java   
+     DoctorDAO dao = new DoctorDAO();
+
+     // Add a doctor
+     Doctor doctor1 = new Doctor(105, "Dr. Sarah", "Neurology");
+     dao.addDoctor(doctor1);
+
+     // Display all doctors
+     dao.displayAllDoctors(); */
+        
 
         while (true) {
 
