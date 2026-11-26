@@ -1,151 +1,55 @@
-# 🏥 Clinic Appointment Management System
+# Clinic Appointment Management System
 
-A Java-based **Clinic Appointment Management System** developed using **Object-Oriented Programming (OOP)**, **JDBC**, and **MySQL**. The application allows clinic staff to manage doctors, patients, appointments, and doctor availability through a console-based interface.
+A Java console application for managing clinic doctors, patients, and appointments. It uses JDBC to store and retrieve records in a MySQL database.
 
----
+## Features
 
-## 📌 Features
+- Register doctors and patients
+- Search for doctors by ID or specialization
+- Create, reschedule, cancel, and list appointments
+- List registered doctors and patients
+- Generate appointment reminders and record their sent status
 
-- Register Doctors
-- Register Patients
-- Book Appointments
-- Reschedule Appointments
-- Cancel Appointments
-- Search Doctor by ID
-- Search Doctor by Specialization
-- View Available Doctor Slots
-- View All Doctors
-- View All Patients
-- View All Appointments
-- Generate Appointment Reminders
+The menu includes a doctor-slot option, but viewing available slots is not implemented yet.
 
----
+## Technology
 
-## 🛠️ Technologies Used
+- Java 21
+- MySQL with JDBC
+- DAO (Data Access Object) classes for database operations
+- Eclipse project configuration
 
-- Java
-- JDBC
-- MySQL
-- Eclipse IDE
-- Git & GitHub
+## Project layout
 
----
-
-## 📂 Project Structure
-
-```
-ClinicAppointmentManagement/
-│
-├── src/
-│   ├── clinic/
-│   │   ├── Doctor.java
-│   │   ├── Patient.java
-│   │   ├── Appointment.java
-│   │   ├── ClinicAdmin.java
-│   │   └── Main.java
-│   │
-│   └── database/
-│       ├── DBConnection.java
-│       ├── DoctorDAO.java
-│       ├── PatientDAO.java
-│       ├── AppointmentDAO.java
-│       └── TestConnection.java
+```text
+src/
+├── clinic/
+│   ├── Appointment.java
+│   ├── ClinicAdmin.java
+│   ├── Doctor.java
+│   ├── Main.java
+│   └── Patient.java
+└── database/
+    ├── AppointmentDAO.java
+    ├── DBConnection.java
+    ├── DoctorDAO.java
+    ├── PatientDAO.java
+    └── TestConnection.java
 ```
 
----
+## Setup and run
 
-## 🗄️ Database
+1. Clone the repository and open it as a Java project in Eclipse.
+2. Install MySQL and create a database named `clinic_management`.
+3. Create the tables expected by the DAO classes: `doctors`, `patients`, `appointments`, and `doctor_slots`. The database schema script is not included in this repository.
+4. Add MySQL Connector/J to the project classpath.
+5. Set the MySQL username and password in `src/database/DBConnection.java`. Do not commit real database credentials.
+6. Run `src/clinic/Main.java`.
 
-Database Name:
+The console menu lets you register doctors and patients, manage appointments, search doctors, view records, and generate reminders.
 
-```
-clinic_management
-```
+## Author
 
-Tables:
+**Sindhuja**
 
-- doctors
-- patients
-- appointments
-- doctor_slots
-
----
-
-## ▶️ How to Run
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/<your-username>/Clinic-Appointment-Management-System.git
-```
-
-2. Open the project in Eclipse.
-
-3. Create a MySQL database named:
-
-```
-clinic_management
-```
-
-4. Execute the SQL scripts to create the required tables.
-
-5. Update the database credentials in:
-
-```
-DBConnection.java
-```
-
-6. Run `Main.java`.
-
----
-
-## 📸 Application Menu
-
-```
-1. Register Doctor
-2. Register Patient
-3. Book Appointment
-4. Reschedule Appointment
-5. Cancel Appointment
-6. Search Doctor by ID
-7. Search Doctor by Specialization
-8. View Available Slots
-9. View All Appointments
-10. Generate Reminders
-11. View All Doctors
-12. View All Patients
-0. Exit
-```
-
----
-
-## 📖 Concepts Demonstrated
-
-- Object-Oriented Programming
-- Classes & Objects
-- Encapsulation
-- Constructors
-- Collections (ArrayList)
-- JDBC
-- DAO (Data Access Object) Pattern
-- CRUD Operations
-- MySQL Database Integration
-- Exception Handling
-
----
-
-## 🚀 Future Improvements
-
-- Login and authentication
-- Appointment conflict detection
-- GUI using JavaFX or Swing
-- Export reports to PDF/Excel
-- Input validation improvements
-
----
-
-## 👨‍💻 Author
-
-**Nandan Krishna**
-
-Built as a Java OOP + JDBC learning project.
+Developed as a clinic appointment management project using Java, JDBC, and MySQL.
